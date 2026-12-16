@@ -213,7 +213,7 @@
   // restrictions" → "Websites" (HTTP referrers), e.g. your-username.github.io/*
   //
   // IMPORTANT: put your own Gemini key here after setting that restriction.
-  var GEMINI_API_KEY = 'AQ.Ab8RN6KyJzPWVngDnXpYHOEKDA1gLIYWUx9JnOLN8AWuD6xRWg';
+  var GEMINI_API_KEY = 'AQ.Ab8RN6Jd7QUEW8JESz44YWD5aVbxfjLNT9HqES_yqlqk9Hx3Ig';
 
   // Token savers: (1) "thinking" is switched off for the short classification
   // jobs this app does (thinking tokens are billed as output), (2) every call's
